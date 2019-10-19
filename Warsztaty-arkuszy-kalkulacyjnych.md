@@ -17,12 +17,18 @@ Stwórz arkusz:
 - PM - 4 miesiące od stycznia
 - QA - 4 miesiące od stycznia
 
-5. Oblisz sumę dla każdej technologii, oblicz sumę całego projektu
+5. Oblicz sumę dla każdej technologii, oblicz sumę całego projektu
 
-6. Dodaj kolumnę "zniżka" - i oblicz 20% zniżki dla pracy PM ipracy iOS deva
+6. Dodaj kolumnę "zniżka" - i oblicz 20% zniżki dla pracy PM i pracy iOS deva
 
-7. Zedytuj czytelnie wykres: np. pogrub nazwy kolumn i rzędów, zamroź rzędy/kolumny, zaznacz wyraźnie sumę
+7. Jeśli zysk dla którejś technologii:
+- jest mniejszy niż 2000 - zaznacz na czerwono
+- jest większy niż 5000 - zaznacz na zielono
 
+8. Zedytuj czytelnie arkusz: 
+- pogrub nazwy kolumn i rzędów i/lub zamroź rzędy/kolumny
+- zaznacz wyraźnie sumę
+- zaznacz w jakiej walucie są obliczenia (PLN)
 
 ## Arkusz "Faktury miesięczne"
 
