@@ -6,7 +6,7 @@ Stwórz arkusz:
 ## "Podsumowanie estymacji"
 1. Kolumny: Stanowisko	Imię	Stawka miesięczna	Ilość miesięcy	Suma
 
-2. Utwórzy arkusz "pomocniczy" i przekopiuj stanowiska i stawki z mojego arkusza
+2. Utwórzy arkusz "pomocniczy" i przekopiuj stanowiska i stawki z mojego arkusza: https://docs.google.com/spreadsheets/d/1H_gEp2Qh55IcO3px6dvKb2vpLZIMSshIp7Rbcs84HcE/edit#gid=0
 
 3. Utwórz listę rozwijaną dla stanowisk, utwórz listę rozwijaną dla stawek
 
