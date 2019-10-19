@@ -1,6 +1,8 @@
-Nowy arkusz kalkulacyjny - współdzielcie z elapilewska@
+## Nowy arkusz kalkulacyjny
 
-Stwórz arkusz
+współdzielcie z elapilewska@
+
+Stwórz arkusz:
 ## "Podsumowanie estymacji"
 1. Kolumny: Stanowisko	Imię	Stawka miesięczna	Ilość miesięcy	Suma
 
