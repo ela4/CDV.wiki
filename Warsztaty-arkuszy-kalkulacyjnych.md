@@ -26,6 +26,6 @@ Stwórz arkusz:
 
 ## Arkusz "Faktury miesięczne"
 
-1. Stwórz kolejny akrusz, w którym jasno rozpiszesz jaka będzie szacowana wysokość faktury w danym miesiącu (pamiętaj o ctr+c/ctrl+v przy formułach;))
+1. Stwórz kolejny akrusz, w którym jasno rozpiszesz jaka będzie szacowana wysokość faktury w danym miesiącu (pamiętaj o ctr+c/ctrl+v przy formułach;)) - pełna stawka bez zniżek
 
 
