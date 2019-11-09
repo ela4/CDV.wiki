@@ -19,7 +19,7 @@ Stwórz arkusz:
 
 5. Oblicz sumę dla każdej technologii, oblicz sumę całego projektu
 
-6. Dodaj kolumnę "zniżka" - i oblicz 20% zniżki dla pracy PM i pracy iOS deva
+6. Dodaj kolumnę "po zniżce" - i oblicz kwotę po danie 20% zniżki dla pracy PM i pracy iOS deva
 
 7. Jeśli zysk dla którejś technologii:
 - jest mniejszy niż 2000 - zaznacz na czerwono
@@ -27,11 +27,15 @@ Stwórz arkusz:
 
 8. Zedytuj czytelnie arkusz: 
 - pogrub nazwy kolumn i rzędów i/lub zamroź rzędy/kolumny
-- zaznacz wyraźnie sumę
+- zaznacz wyraźnie sumę (np pogrubienie)
+- stwórz ramki do tabelki
 - zaznacz w jakiej walucie są obliczenia (PLN)
 
 ## Arkusz "Faktury miesięczne"
 
-1. Stwórz kolejny akrusz, w którym jasno rozpiszesz jaka będzie szacowana wysokość faktury w danym miesiącu (pamiętaj o ctr+c/ctrl+v przy formułach;)) - pełna stawka bez zniżek
+1. Stwórz kolejny akrusz, w którym jasno rozpiszesz jaka będzie szacowana wysokość faktur w danym miesiącu (w styczniu, lutym, marcu i kwietniu)
+ - oblicz pełne stawki, bez zniżek
+ - pamiętaj o ctr+c/ctrl+v przy formułach;) oraz o symbolu $
+ - zedytuj czytelnie arkusz
 
 
