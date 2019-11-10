@@ -43,8 +43,8 @@ Okres pracy poszczególnych członków zespołu:
 - PM - 4 miesiące od stycznia
 - QA - 4 miesiące od stycznia
 
- - oblicz pełne stawki, bez zniżek
- - pamiętaj o ctr+c/ctrl+v przy formułach;) oraz o symbolu $
- - zedytuj czytelnie arkusz
+Oblicz pełne stawki, bez zniżek
+Pamiętaj o ctr+c/ctrl+v przy formułach;) oraz o symbolu $
+Zedytuj czytelnie arkusz
 
 
