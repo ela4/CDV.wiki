@@ -1,14 +1,14 @@
-## Nowy arkusz kalkulacyjny
-
+## Nowy plik - arkusz kalkulacyjny 
+na koncie googla
 współdzielcie z elapilewska@
 
-Stwórz arkusz:
+Stwórz nowy arkusz:
 ## "Podsumowanie estymacji"
 1. Kolumny: Stanowisko	Imię	Stawka miesięczna	Ilość miesięcy	Suma
 
 2. Utwórzy arkusz "pomocniczy" i przekopiuj stanowiska i stawki z mojego arkusza: https://docs.google.com/spreadsheets/d/1H_gEp2Qh55IcO3px6dvKb2vpLZIMSshIp7Rbcs84HcE/edit#gid=0
 
-3. Utwórz listę rozwijaną dla stanowisk, utwórz listę rozwijaną dla stawek
+3. W osobnym arkuszu utwórz listę rozwijaną dla stanowisk, utwórz listę rozwijaną dla stawek
 
 4. Wpisz dowolne imiona, wpisz czas pracy w projekcie:
 - Backend dev - 4 miesiące od stycznia
@@ -34,6 +34,15 @@ Stwórz arkusz:
 ## Arkusz "Faktury miesięczne"
 
 1. Stwórz kolejny akrusz, w którym jasno rozpiszesz jaka będzie szacowana wysokość faktur w danym miesiącu (w styczniu, lutym, marcu i kwietniu)
+
+Dodatkowe info:
+Okres pracy poszczególnych członków zespołu:
+- Backend dev - 4 miesiące od stycznia
+- iOS dev - 3 miesiące od lutego
+- Devops - 0.5 miesiąca w kwietniu
+- PM - 4 miesiące od stycznia
+- QA - 4 miesiące od stycznia
+
  - oblicz pełne stawki, bez zniżek
  - pamiętaj o ctr+c/ctrl+v przy formułach;) oraz o symbolu $
  - zedytuj czytelnie arkusz
