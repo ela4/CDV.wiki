@@ -19,7 +19,7 @@ Stwórz nowy arkusz:
 
 5. Oblicz sumę dla każdej technologii, oblicz sumę całego projektu
 
-6. Dodaj kolumnę "po zniżce" - i oblicz kwotę po danie 20% zniżki dla pracy PM i pracy iOS deva
+6. Dodaj kolumnę "po zniżce" - i oblicz kwotę po uwzględnieniu 20% zniżki dla pracy PM i pracy iOS deva
 
 7. Jeśli zysk dla którejś technologii:
 - jest mniejszy niż 2000 - zaznacz na czerwono
