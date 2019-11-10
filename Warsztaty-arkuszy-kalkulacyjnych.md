@@ -11,11 +11,11 @@ Stwórz nowy arkusz:
 3. W osobnym arkuszu utwórz listę rozwijaną dla stanowisk, utwórz listę rozwijaną dla stawek
 
 4. Wpisz dowolne imiona, wpisz czas pracy w projekcie:
-- Backend dev - 4 miesiące od stycznia
-- iOS dev - 3 miesiące od lutego
-- Devops - 0.5 miesiąca w kwietniu
-- PM - 4 miesiące od stycznia
-- QA - 4 miesiące od stycznia
+- Backend dev - 4 miesiące
+- iOS dev - 3 miesiące
+- Devops - 0.5 miesiąca
+- PM - 4 miesiące
+- QA - 4 miesiące
 
 5. Oblicz sumę dla każdej technologii, oblicz sumę całego projektu
 
