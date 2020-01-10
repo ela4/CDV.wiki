@@ -26,9 +26,9 @@ Stwórz nowy arkusz:
 - jest większy niż 5000 - zaznacz na zielono
 
 8. Zedytuj czytelnie arkusz: 
-- pogrub nazwy kolumn i rzędów i/lub zamroź rzędy/kolumny
+- pogrub nazwy kolumn i rzędów i/lub zablokuj rzędy/kolumny
 - zaznacz wyraźnie sumę (np pogrubienie)
-- stwórz ramki do tabelki
+- dodaj obramowanie do tabelki
 - zaznacz w jakiej walucie są obliczenia (PLN)
 
 ## Arkusz "Faktury miesięczne"
